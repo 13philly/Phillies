@@ -4,7 +4,7 @@
     "name": "Philadelphia Phillies"
   },
   "season": 2026,
-  "updatedAt": "2026-12-01T01:13:56.510Z",
+  "updatedAt": "2026-12-02T01:24:15.797Z",
   "source": "MLB Stats API",
   "players": [
     {
@@ -75,7 +75,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:51.066Z"
+      "updatedAt": "2026-12-02T01:24:11.672Z"
     },
     {
       "id": 660604,
@@ -145,14 +145,14 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:51.226Z"
+      "updatedAt": "2026-12-02T01:24:11.775Z"
     },
     {
       "id": 686934,
       "name": "Alex McFarlane",
       "firstName": "Alexander",
       "lastName": "McFarlane",
-      "number": "71",
+      "number": "47",
       "position": {
         "code": "1",
         "name": "Pitcher",
@@ -215,7 +215,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:51.356Z"
+      "updatedAt": "2026-12-02T01:24:11.900Z"
     },
     {
       "id": 691725,
@@ -285,7 +285,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:51.521Z"
+      "updatedAt": "2026-12-02T01:24:12.018Z"
     },
     {
       "id": 641745,
@@ -355,7 +355,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:51.678Z"
+      "updatedAt": "2026-12-02T01:24:12.119Z"
     },
     {
       "id": 669016,
@@ -432,7 +432,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:51.821Z"
+      "updatedAt": "2026-12-02T01:24:12.236Z"
     },
     {
       "id": 804858,
@@ -509,7 +509,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:52.008Z"
+      "updatedAt": "2026-12-02T01:24:12.313Z"
     },
     {
       "id": 547180,
@@ -586,7 +586,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:52.149Z"
+      "updatedAt": "2026-12-02T01:24:12.419Z"
     },
     {
       "id": 681082,
@@ -663,7 +663,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:52.283Z"
+      "updatedAt": "2026-12-02T01:24:12.508Z"
     },
     {
       "id": 668873,
@@ -733,7 +733,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:52.435Z"
+      "updatedAt": "2026-12-02T01:24:12.610Z"
     },
     {
       "id": 663767,
@@ -803,7 +803,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:52.618Z"
+      "updatedAt": "2026-12-02T01:24:12.737Z"
     },
     {
       "id": 687515,
@@ -880,7 +880,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:52.774Z"
+      "updatedAt": "2026-12-02T01:24:12.864Z"
     },
     {
       "id": 650911,
@@ -950,7 +950,84 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:52.894Z"
+      "updatedAt": "2026-12-02T01:24:12.989Z"
+    },
+    {
+      "id": 662139,
+      "name": "Daulton Varsho",
+      "firstName": "Daulton",
+      "lastName": "Varsho",
+      "number": "9",
+      "position": {
+        "code": "8",
+        "name": "Outfielder",
+        "abbreviation": "CF"
+      },
+      "bt": {
+        "bats": "L",
+        "throws": "R"
+      },
+      "physical": {
+        "height": "5' 8\"",
+        "weight": 207,
+        "birthDate": "1996-07-02",
+        "birthCity": "Marshfield",
+        "birthCountry": "USA"
+      },
+      "roster": {
+        "status": "ACTIVE",
+        "rosterType": "40-MAN",
+        "active": true,
+        "injured": false,
+        "fortyMan": true
+      },
+      "stats": {
+        "type": "hitter",
+        "hitting": {
+          "season": {
+            "gamesPlayed": 140,
+            "plateAppearances": 526,
+            "atBats": 484,
+            "runs": 51,
+            "hits": 107,
+            "doubles": 23,
+            "triples": 3,
+            "homeRuns": 12,
+            "rbi": 40,
+            "baseOnBalls": 39,
+            "strikeOuts": 107,
+            "stolenBases": 12,
+            "caughtStealing": 0,
+            "avg": ".221",
+            "obp": ".281",
+            "slg": ".355",
+            "ops": ".636",
+            "babip": ".260",
+            "totalBases": 172
+          },
+          "advanced": {
+            "iso": ".134",
+            "pitchesPerPlateAppearance": "3.798",
+            "walksPerPlateAppearance": ".074",
+            "strikeoutsPerPlateAppearance": ".203",
+            "homeRunsPerPlateAppearance": ".023",
+            "walksPerStrikeout": ".364",
+            "extraBaseHits": 38
+          },
+          "sabermetrics": {
+            "war": 0.7754,
+            "wpa": null,
+            "wpaMinus": null,
+            "wpaPlus": null,
+            "re24": null,
+            "wrcPlus": null,
+            "wraa": null,
+            "woba": 0.280803
+          }
+        },
+        "pitching": null
+      },
+      "updatedAt": "2026-12-02T01:24:13.091Z"
     },
     {
       "id": 656537,
@@ -1027,7 +1104,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:53.045Z"
+      "updatedAt": "2026-12-02T01:24:13.180Z"
     },
     {
       "id": 694025,
@@ -1104,7 +1181,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:53.210Z"
+      "updatedAt": "2026-12-02T01:24:13.279Z"
     },
     {
       "id": 687282,
@@ -1181,7 +1258,84 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:53.385Z"
+      "updatedAt": "2026-12-02T01:24:13.390Z"
+    },
+    {
+      "id": 650402,
+      "name": "Gleyber Torres",
+      "firstName": "Gleyber",
+      "lastName": "Torres",
+      "number": "25",
+      "position": {
+        "code": "4",
+        "name": "Second Base",
+        "abbreviation": "2B"
+      },
+      "bt": {
+        "bats": "R",
+        "throws": "R"
+      },
+      "physical": {
+        "height": "5' 10\"",
+        "weight": 205,
+        "birthDate": "1996-12-13",
+        "birthCity": "Caracas",
+        "birthCountry": "Venezuela"
+      },
+      "roster": {
+        "status": "ACTIVE",
+        "rosterType": "40-MAN",
+        "active": true,
+        "injured": false,
+        "fortyMan": true
+      },
+      "stats": {
+        "type": "hitter",
+        "hitting": {
+          "season": {
+            "gamesPlayed": 96,
+            "plateAppearances": 420,
+            "atBats": 358,
+            "runs": 57,
+            "hits": 93,
+            "doubles": 13,
+            "triples": 0,
+            "homeRuns": 8,
+            "rbi": 38,
+            "baseOnBalls": 57,
+            "strikeOuts": 81,
+            "stolenBases": 0,
+            "caughtStealing": 0,
+            "avg": ".260",
+            "obp": ".364",
+            "slg": ".363",
+            "ops": ".727",
+            "babip": ".314",
+            "totalBases": 130
+          },
+          "advanced": {
+            "iso": ".103",
+            "pitchesPerPlateAppearance": "4.224",
+            "walksPerPlateAppearance": ".136",
+            "strikeoutsPerPlateAppearance": ".193",
+            "homeRunsPerPlateAppearance": ".019",
+            "walksPerStrikeout": ".704",
+            "extraBaseHits": 21
+          },
+          "sabermetrics": {
+            "war": 0.96154,
+            "wpa": null,
+            "wpaMinus": null,
+            "wpaPlus": null,
+            "re24": null,
+            "wrcPlus": null,
+            "wraa": null,
+            "woba": 0.32799
+          }
+        },
+        "pitching": null
+      },
+      "updatedAt": "2026-12-02T01:24:13.499Z"
     },
     {
       "id": 680880,
@@ -1251,7 +1405,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:53.585Z"
+      "updatedAt": "2026-12-02T01:24:13.637Z"
     },
     {
       "id": 592663,
@@ -1328,7 +1482,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:53.768Z"
+      "updatedAt": "2026-12-02T01:24:13.748Z"
     },
     {
       "id": 666200,
@@ -1398,7 +1552,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:53.908Z"
+      "updatedAt": "2026-12-02T01:24:13.889Z"
     },
     {
       "id": 661395,
@@ -1468,7 +1622,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:54.111Z"
+      "updatedAt": "2026-12-02T01:24:14.005Z"
     },
     {
       "id": 679032,
@@ -1545,7 +1699,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:54.232Z"
+      "updatedAt": "2026-12-02T01:24:14.089Z"
     },
     {
       "id": 680742,
@@ -1615,7 +1769,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:54.358Z"
+      "updatedAt": "2026-12-02T01:24:14.200Z"
     },
     {
       "id": 673929,
@@ -1685,7 +1839,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:54.500Z"
+      "updatedAt": "2026-12-02T01:24:14.300Z"
     },
     {
       "id": 702222,
@@ -1762,7 +1916,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:54.639Z"
+      "updatedAt": "2026-12-02T01:24:14.405Z"
     },
     {
       "id": 670224,
@@ -1839,7 +1993,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:54.792Z"
+      "updatedAt": "2026-12-02T01:24:14.490Z"
     },
     {
       "id": 679775,
@@ -1909,7 +2063,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:54.935Z"
+      "updatedAt": "2026-12-02T01:24:14.592Z"
     },
     {
       "id": 656941,
@@ -1986,7 +2140,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:55.100Z"
+      "updatedAt": "2026-12-02T01:24:14.708Z"
     },
     {
       "id": 676661,
@@ -2056,7 +2210,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:55.264Z"
+      "updatedAt": "2026-12-02T01:24:14.838Z"
     },
     {
       "id": 689147,
@@ -2126,7 +2280,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:55.394Z"
+      "updatedAt": "2026-12-02T01:24:14.962Z"
     },
     {
       "id": 805249,
@@ -2203,7 +2357,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:55.553Z"
+      "updatedAt": "2026-12-02T01:24:15.059Z"
     },
     {
       "id": 665561,
@@ -2280,7 +2434,84 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:55.679Z"
+      "updatedAt": "2026-12-02T01:24:15.164Z"
+    },
+    {
+      "id": 657656,
+      "name": "Ramón Laureano",
+      "firstName": "Ramón",
+      "lastName": "Laureano",
+      "number": "4",
+      "position": {
+        "code": "O",
+        "name": "Outfield",
+        "abbreviation": "OF"
+      },
+      "bt": {
+        "bats": "R",
+        "throws": "R"
+      },
+      "physical": {
+        "height": "5' 9\"",
+        "weight": 203,
+        "birthDate": "1994-07-15",
+        "birthCity": "Santo Domingo",
+        "birthCountry": "Dominican Republic"
+      },
+      "roster": {
+        "status": "ACTIVE",
+        "rosterType": "40-MAN",
+        "active": true,
+        "injured": false,
+        "fortyMan": true
+      },
+      "stats": {
+        "type": "hitter",
+        "hitting": {
+          "season": {
+            "gamesPlayed": 53,
+            "plateAppearances": 206,
+            "atBats": 182,
+            "runs": 23,
+            "hits": 37,
+            "doubles": 6,
+            "triples": 2,
+            "homeRuns": 7,
+            "rbi": 21,
+            "baseOnBalls": 20,
+            "strikeOuts": 65,
+            "stolenBases": 7,
+            "caughtStealing": 2,
+            "avg": ".203",
+            "obp": ".286",
+            "slg": ".374",
+            "ops": ".660",
+            "babip": ".268",
+            "totalBases": 68
+          },
+          "advanced": {
+            "iso": ".170",
+            "pitchesPerPlateAppearance": "4.112",
+            "walksPerPlateAppearance": ".097",
+            "strikeoutsPerPlateAppearance": ".316",
+            "homeRunsPerPlateAppearance": ".034",
+            "walksPerStrikeout": ".308",
+            "extraBaseHits": 15
+          },
+          "sabermetrics": {
+            "war": 0.21782,
+            "wpa": null,
+            "wpaMinus": null,
+            "wpaPlus": null,
+            "re24": null,
+            "wrcPlus": null,
+            "wraa": null,
+            "woba": 0.291799
+          }
+        },
+        "pitching": null
+      },
+      "updatedAt": "2026-12-02T01:24:15.253Z"
     },
     {
       "id": 694376,
@@ -2357,7 +2588,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:55.888Z"
+      "updatedAt": "2026-12-02T01:24:15.413Z"
     },
     {
       "id": 621383,
@@ -2427,7 +2658,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:56.060Z"
+      "updatedAt": "2026-12-02T01:24:15.498Z"
     },
     {
       "id": 641835,
@@ -2497,7 +2728,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:56.215Z"
+      "updatedAt": "2026-12-02T01:24:15.586Z"
     },
     {
       "id": 607208,
@@ -2574,7 +2805,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-01T01:13:56.362Z"
+      "updatedAt": "2026-12-02T01:24:15.676Z"
     },
     {
       "id": 554430,
@@ -2644,7 +2875,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-01T01:13:56.510Z"
+      "updatedAt": "2026-12-02T01:24:15.797Z"
     }
   ]
 }
