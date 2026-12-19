@@ -4,7 +4,7 @@
     "name": "Philadelphia Phillies"
   },
   "season": 2026,
-  "updatedAt": "2026-12-19T04:06:03.649Z",
+  "updatedAt": "2026-12-19T11:34:25.179Z",
   "source": "MLB Stats API",
   "players": [
     {
@@ -75,7 +75,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:05:56.463Z"
+      "updatedAt": "2026-12-19T11:34:19.883Z"
     },
     {
       "id": 660604,
@@ -145,7 +145,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:05:56.590Z"
+      "updatedAt": "2026-12-19T11:34:20.065Z"
     },
     {
       "id": 686934,
@@ -215,7 +215,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:05:56.703Z"
+      "updatedAt": "2026-12-19T11:34:20.195Z"
     },
     {
       "id": 691725,
@@ -285,7 +285,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:05:57.508Z"
+      "updatedAt": "2026-12-19T11:34:20.329Z"
     },
     {
       "id": 641745,
@@ -355,7 +355,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:05:57.653Z"
+      "updatedAt": "2026-12-19T11:34:20.452Z"
     },
     {
       "id": 669016,
@@ -420,7 +420,7 @@
             "extraBaseHits": 40
           },
           "sabermetrics": {
-            "war": 0.34434,
+            "war": 0.34382,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -432,7 +432,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:05:57.803Z"
+      "updatedAt": "2026-12-19T11:34:20.590Z"
     },
     {
       "id": 804858,
@@ -509,7 +509,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:05:57.946Z"
+      "updatedAt": "2026-12-19T11:34:20.706Z"
     },
     {
       "id": 547180,
@@ -574,7 +574,7 @@
             "extraBaseHits": 64
           },
           "sabermetrics": {
-            "war": 3.31954,
+            "war": 3.32053,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -586,7 +586,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:05:58.090Z"
+      "updatedAt": "2026-12-19T11:34:20.850Z"
     },
     {
       "id": 681082,
@@ -651,7 +651,7 @@
             "extraBaseHits": 52
           },
           "sabermetrics": {
-            "war": 3.84377,
+            "war": 3.84289,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -663,7 +663,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:05:58.212Z"
+      "updatedAt": "2026-12-19T11:34:21.005Z"
     },
     {
       "id": 668873,
@@ -733,7 +733,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:05:59.037Z"
+      "updatedAt": "2026-12-19T11:34:21.154Z"
     },
     {
       "id": 663767,
@@ -803,7 +803,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:05:59.211Z"
+      "updatedAt": "2026-12-19T11:34:21.339Z"
     },
     {
       "id": 687515,
@@ -868,7 +868,7 @@
             "extraBaseHits": 7
           },
           "sabermetrics": {
-            "war": -0.5923,
+            "war": -0.59192,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -880,7 +880,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:05:59.345Z"
+      "updatedAt": "2026-12-19T11:34:21.559Z"
     },
     {
       "id": 650911,
@@ -950,7 +950,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:05:59.471Z"
+      "updatedAt": "2026-12-19T11:34:21.721Z"
     },
     {
       "id": 662139,
@@ -1015,7 +1015,7 @@
             "extraBaseHits": 38
           },
           "sabermetrics": {
-            "war": 0.7754,
+            "war": 0.77756,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -1027,7 +1027,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:05:59.630Z"
+      "updatedAt": "2026-12-19T11:34:21.831Z"
     },
     {
       "id": 656537,
@@ -1104,7 +1104,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:05:59.767Z"
+      "updatedAt": "2026-12-19T11:34:21.971Z"
     },
     {
       "id": 694025,
@@ -1181,7 +1181,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:05:59.922Z"
+      "updatedAt": "2026-12-19T11:34:22.131Z"
     },
     {
       "id": 687282,
@@ -1246,7 +1246,7 @@
             "extraBaseHits": 6
           },
           "sabermetrics": {
-            "war": -0.55564,
+            "war": -0.55594,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -1258,7 +1258,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:06:00.039Z"
+      "updatedAt": "2026-12-19T11:34:22.292Z"
     },
     {
       "id": 650402,
@@ -1323,7 +1323,7 @@
             "extraBaseHits": 21
           },
           "sabermetrics": {
-            "war": 0.96154,
+            "war": 0.96261,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -1335,7 +1335,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:06:00.164Z"
+      "updatedAt": "2026-12-19T11:34:22.406Z"
     },
     {
       "id": 680880,
@@ -1405,7 +1405,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:06:00.319Z"
+      "updatedAt": "2026-12-19T11:34:22.561Z"
     },
     {
       "id": 592663,
@@ -1470,7 +1470,7 @@
             "extraBaseHits": 30
           },
           "sabermetrics": {
-            "war": 0.67892,
+            "war": 0.67891,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -1482,7 +1482,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:06:00.476Z"
+      "updatedAt": "2026-12-19T11:34:22.683Z"
     },
     {
       "id": 666200,
@@ -1552,7 +1552,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:06:00.615Z"
+      "updatedAt": "2026-12-19T11:34:22.789Z"
     },
     {
       "id": 661395,
@@ -1622,7 +1622,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:06:00.743Z"
+      "updatedAt": "2026-12-19T11:34:22.910Z"
     },
     {
       "id": 679032,
@@ -1699,7 +1699,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:06:00.842Z"
+      "updatedAt": "2026-12-19T11:34:22.995Z"
     },
     {
       "id": 680742,
@@ -1769,7 +1769,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:06:00.964Z"
+      "updatedAt": "2026-12-19T11:34:23.140Z"
     },
     {
       "id": 673929,
@@ -1839,7 +1839,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:06:01.104Z"
+      "updatedAt": "2026-12-19T11:34:23.288Z"
     },
     {
       "id": 702222,
@@ -1904,7 +1904,7 @@
             "extraBaseHits": 27
           },
           "sabermetrics": {
-            "war": 0.17689,
+            "war": 0.17725,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -1916,7 +1916,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:06:01.267Z"
+      "updatedAt": "2026-12-19T11:34:23.430Z"
     },
     {
       "id": 670224,
@@ -1981,7 +1981,7 @@
             "extraBaseHits": 1
           },
           "sabermetrics": {
-            "war": -0.39365,
+            "war": -0.39351,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -1993,7 +1993,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:06:01.374Z"
+      "updatedAt": "2026-12-19T11:34:23.568Z"
     },
     {
       "id": 679775,
@@ -2063,7 +2063,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:06:02.149Z"
+      "updatedAt": "2026-12-19T11:34:23.682Z"
     },
     {
       "id": 656941,
@@ -2128,7 +2128,7 @@
             "extraBaseHits": 66
           },
           "sabermetrics": {
-            "war": 2.88847,
+            "war": 2.88834,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -2140,7 +2140,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:06:02.285Z"
+      "updatedAt": "2026-12-19T11:34:23.833Z"
     },
     {
       "id": 676661,
@@ -2210,7 +2210,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:06:02.439Z"
+      "updatedAt": "2026-12-19T11:34:23.965Z"
     },
     {
       "id": 689147,
@@ -2280,7 +2280,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:06:02.624Z"
+      "updatedAt": "2026-12-19T11:34:24.143Z"
     },
     {
       "id": 805249,
@@ -2345,7 +2345,7 @@
             "extraBaseHits": 0
           },
           "sabermetrics": {
-            "war": -0.71949,
+            "war": -0.71947,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -2357,7 +2357,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:06:02.747Z"
+      "updatedAt": "2026-12-19T11:34:24.246Z"
     },
     {
       "id": 665561,
@@ -2422,7 +2422,7 @@
             "extraBaseHits": 2
           },
           "sabermetrics": {
-            "war": -0.48891,
+            "war": -0.48884,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -2434,7 +2434,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:06:02.883Z"
+      "updatedAt": "2026-12-19T11:34:24.374Z"
     },
     {
       "id": 657656,
@@ -2499,7 +2499,7 @@
             "extraBaseHits": 15
           },
           "sabermetrics": {
-            "war": 0.21782,
+            "war": 0.21804,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -2511,7 +2511,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:06:03.011Z"
+      "updatedAt": "2026-12-19T11:34:24.523Z"
     },
     {
       "id": 694376,
@@ -2576,7 +2576,7 @@
             "extraBaseHits": 7
           },
           "sabermetrics": {
-            "war": -0.20702,
+            "war": -0.20719,
             "wpa": null,
             "wpaMinus": null,
             "wpaPlus": null,
@@ -2588,7 +2588,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:06:03.140Z"
+      "updatedAt": "2026-12-19T11:34:24.664Z"
     },
     {
       "id": 621383,
@@ -2658,7 +2658,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:06:03.273Z"
+      "updatedAt": "2026-12-19T11:34:24.770Z"
     },
     {
       "id": 641835,
@@ -2728,7 +2728,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:06:03.413Z"
+      "updatedAt": "2026-12-19T11:34:24.928Z"
     },
     {
       "id": 607208,
@@ -2805,7 +2805,7 @@
         },
         "pitching": null
       },
-      "updatedAt": "2026-12-19T04:06:03.527Z"
+      "updatedAt": "2026-12-19T11:34:25.056Z"
     },
     {
       "id": 554430,
@@ -2875,7 +2875,7 @@
         },
         "hitting": null
       },
-      "updatedAt": "2026-12-19T04:06:03.649Z"
+      "updatedAt": "2026-12-19T11:34:25.179Z"
     }
   ]
 }
